@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>classwork</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <style>
+          header {
+            background: green;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            background-color: #1eaa59;
+            color: white;
+            padding: 1rem 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            justify-content: left;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        .hero {
+            background: url(image1.jpg) center/cover no-repeat;
+            height: 120vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1rem;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            padding: 10rem;
+            background-color: white;
+        }
+
+        .item {
+            background-color: gray;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: left;
+            width: 300px;
+            transition: transform 0.3s ease;
+        }
+
+        .item:hover {
+            transform: translateY(-5px);
+        }
+
+        .item h3 {
+            margin: 10px 0;
+        }
+
+        .item p {
+            font-size: 1rem;
+            color: #333;
+        }
+
+        .item h6 {
+            font-size: 0.8rem;
+            color: white;
+            background-color: hotpink;
+            margin-bottom: 10px;
+            text-align: right;
+            padding: 5px 5px 5px 2px;
+            position: relative;
+            bottom: 65px;
+            border-radius: 40px;
+            width: 30px;
+            left: 300px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Our Website</h1>
+                <p>We design your dreams!</p>
+            </div>
+        </section>
+        <section class="products">
+            <div class="item">
+                <h6>New</h6>
+                <h3>Product 1</h3>
+                <p>This is a simple card to show positioning</p>
+            </div>
+            <div class="item">
+                <h6>Hot</h6>
+                <h3>Product 2</h3>
+                <p>This is a simple card to show positioning</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
